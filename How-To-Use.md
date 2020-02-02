@@ -1,5 +1,5 @@
 1. Clone the repo.
-2. Go to root directory and run mvnw spring-boot:run (or use your own mvn command from path variable
+2. Go to root directory and run ./mvnw spring-boot:run (or use your own mvn command if you have path variable set up)
 3. Go to bambeuro-ui and run "npm start"
 4. Navigate to localhost:8080/login to begin application (just localhost:8080 will redirect here as well
 5. Create two users (remember the names). Login as one and you should be able to see current balance 
